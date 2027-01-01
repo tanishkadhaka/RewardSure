@@ -1,0 +1,236 @@
+[
+  {
+    "card_ref": "CARD-0001",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "77.66"
+  },
+  {
+    "card_ref": "CARD-0001",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "202.01"
+  },
+  {
+    "card_ref": "CARD-0002",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "226.64"
+  },
+  {
+    "card_ref": "CARD-0002",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "109.55"
+  },
+  {
+    "card_ref": "CARD-0003",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "377.70"
+  },
+  {
+    "card_ref": "CARD-0003",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "90.10"
+  },
+  {
+    "card_ref": "CARD-0004",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "1000.00"
+  },
+  {
+    "card_ref": "CARD-0004",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "143.13"
+  },
+  {
+    "card_ref": "CARD-0005",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "124.28"
+  },
+  {
+    "card_ref": "CARD-0005",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "194.60"
+  },
+  {
+    "card_ref": "CARD-0006",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "324.09"
+  },
+  {
+    "card_ref": "CARD-0006",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "174.75"
+  },
+  {
+    "card_ref": "CARD-0007",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "1500.00"
+  },
+  {
+    "card_ref": "CARD-0007",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "111.24"
+  },
+  {
+    "card_ref": "CARD-0008",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "368.41"
+  },
+  {
+    "card_ref": "CARD-0008",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "-74.93"
+  },
+  {
+    "card_ref": "CARD-0009",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "184.28"
+  },
+  {
+    "card_ref": "CARD-0009",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "176.85"
+  },
+  {
+    "card_ref": "CARD-0010",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "191.16"
+  },
+  {
+    "card_ref": "CARD-0010",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "153.13"
+  },
+  {
+    "card_ref": "CARD-0011",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "132.43"
+  },
+  {
+    "card_ref": "CARD-0011",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "105.72"
+  },
+  {
+    "card_ref": "CARD-0012",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "546.62"
+  },
+  {
+    "card_ref": "CARD-0012",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "151.90"
+  },
+  {
+    "card_ref": "CARD-0013",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "343.91"
+  },
+  {
+    "card_ref": "CARD-0013",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "-99.03"
+  },
+  {
+    "card_ref": "CARD-0014",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "1000.00"
+  },
+  {
+    "card_ref": "CARD-0014",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "190.45"
+  },
+  {
+    "card_ref": "CARD-0015",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "192.80"
+  },
+  {
+    "card_ref": "CARD-0015",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "96.65"
+  },
+  {
+    "card_ref": "CARD-0016",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "376.05"
+  },
+  {
+    "card_ref": "CARD-0016",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "134.22"
+  },
+  {
+    "card_ref": "CARD-0017",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "1000.00"
+  },
+  {
+    "card_ref": "CARD-0017",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "203.52"
+  },
+  {
+    "card_ref": "CARD-0018",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "420.22"
+  },
+  {
+    "card_ref": "CARD-0018",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "-69.42"
+  },
+  {
+    "card_ref": "CARD-0019",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "142.33"
+  },
+  {
+    "card_ref": "CARD-0020",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "paid": "166.82"
+  },
+  {
+    "card_ref": "CARD-0020",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "paid": "200.66"
+  }
+]

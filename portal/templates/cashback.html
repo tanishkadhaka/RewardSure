@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+{% if rows is none %}
+<h1>No card found</h1>
+<p>There is no card with the reference {{ card }}.</p>
+{% else %}
+<h1>Cashback for {{ card }}</h1>
+<table>
+  <thead><tr><th>Statement period</th><th>Cashback paid</th></tr></thead>
+  <tbody>
+    {% for row in rows %}
+    <tr><th scope="row">{{ row.period }}</th><td>{{ row.paid }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}
