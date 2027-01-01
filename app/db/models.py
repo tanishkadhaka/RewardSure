@@ -103,3 +103,24 @@ class AuditRecord(Base):
     file_hash: Mapped[str]
     statement_id: Mapped[int | None] = mapped_column(ForeignKey("statements.id"))
     detail: Mapped[str]
+
+
+class PortalCheck(Base):
+    """What the rewards portal showed for a statement, and the verdict at that moment."""
+
+    __tablename__ = "portal_checks"
+    __table_args__ = (
+        CheckConstraint("outcome IN ('match', 'mismatch', 'not_shown', 'unreadable')", name="outcome_known"),
+        CheckConstraint("(outcome = 'match') = (screenshot IS NULL)", name="failure_has_screenshot"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    statement_id: Mapped[int] = mapped_column(ForeignKey("statements.id"))
+    at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    portal_url: Mapped[str]
+    shown_text: Mapped[str | None]
+    shown: Mapped[Decimal | None] = mapped_column(Money)
+    expected: Mapped[Decimal] = mapped_column(Money)
+    difference: Mapped[Decimal | None] = mapped_column(Money)
+    outcome: Mapped[str]
+    screenshot: Mapped[str | None]  # file name inside the evidence folder

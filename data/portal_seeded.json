@@ -1,0 +1,44 @@
+[
+  {
+    "card_ref": "CARD-0001",
+    "period_start": "2026-01-01",
+    "fault": "underpaid",
+    "expected": "102.66",
+    "shown": "77.66"
+  },
+  {
+    "card_ref": "CARD-0003",
+    "period_start": "2026-02-01",
+    "fault": "missing reversal",
+    "expected": "-121.29",
+    "shown": "90.10"
+  },
+  {
+    "card_ref": "CARD-0007",
+    "period_start": "2026-01-01",
+    "fault": "missed cap",
+    "expected": "1000.00",
+    "shown": "1500.00"
+  },
+  {
+    "card_ref": "CARD-0012",
+    "period_start": "2026-01-01",
+    "fault": "paid twice",
+    "expected": "273.31",
+    "shown": "546.62"
+  },
+  {
+    "card_ref": "CARD-0015",
+    "period_start": "2026-02-01",
+    "fault": "just over the tolerance",
+    "expected": "95.64",
+    "shown": "96.65"
+  },
+  {
+    "card_ref": "CARD-0019",
+    "period_start": "2026-02-01",
+    "fault": "not shown",
+    "expected": "199.59",
+    "shown": null
+  }
+]
