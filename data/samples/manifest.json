@@ -1,0 +1,282 @@
+[
+  {
+    "card_ref": "CARD-0001",
+    "layout": "a",
+    "scenario": "correct",
+    "files": [
+      "a-CARD-0001-2026-01.pdf",
+      "a-CARD-0001-2026-02.pdf"
+    ],
+    "exceptions": []
+  },
+  {
+    "card_ref": "CARD-0002",
+    "layout": "a",
+    "scenario": "correct_same_period_refund",
+    "files": [
+      "a-CARD-0002-2026-01.pdf",
+      "a-CARD-0002-2026-02.pdf"
+    ],
+    "exceptions": []
+  },
+  {
+    "card_ref": "CARD-0003",
+    "layout": "a",
+    "scenario": "correct_later_refund",
+    "files": [
+      "a-CARD-0003-2026-01.pdf",
+      "a-CARD-0003-2026-02.pdf"
+    ],
+    "exceptions": []
+  },
+  {
+    "card_ref": "CARD-0004",
+    "layout": "a",
+    "scenario": "correct_capped_later_refund",
+    "files": [
+      "a-CARD-0004-2026-01.pdf",
+      "a-CARD-0004-2026-02.pdf"
+    ],
+    "exceptions": []
+  },
+  {
+    "card_ref": "CARD-0005",
+    "layout": "a",
+    "scenario": "unmatched_refund",
+    "files": [
+      "a-CARD-0005-2026-01.pdf",
+      "a-CARD-0005-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "unmatched_refund",
+        "period_start": "2026-02-01"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0006",
+    "layout": "a",
+    "scenario": "wrong_rate",
+    "files": [
+      "a-CARD-0006-2026-01.pdf",
+      "a-CARD-0006-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-01-01",
+        "expected": "324.09",
+        "paid": "187.06"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0007",
+    "layout": "a",
+    "scenario": "missed_cap",
+    "files": [
+      "a-CARD-0007-2026-01.pdf",
+      "a-CARD-0007-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-01-01",
+        "expected": "1000.00",
+        "paid": "1500.00"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0008",
+    "layout": "a",
+    "scenario": "missing_reversal",
+    "files": [
+      "a-CARD-0008-2026-01.pdf",
+      "a-CARD-0008-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-02-01",
+        "expected": "-74.93",
+        "paid": "125.33"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0009",
+    "layout": "a",
+    "scenario": "rewarded_fee",
+    "files": [
+      "a-CARD-0009-2026-01.pdf",
+      "a-CARD-0009-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-01-01",
+        "expected": "184.28",
+        "paid": "199.28"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0010",
+    "layout": "a",
+    "scenario": "duplicate_credit",
+    "files": [
+      "a-CARD-0010-2026-01.pdf",
+      "a-CARD-0010-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-01-01",
+        "expected": "191.16",
+        "paid": "382.32"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0011",
+    "layout": "b",
+    "scenario": "correct",
+    "files": [
+      "b-CARD-0011-2026-01.pdf",
+      "b-CARD-0011-2026-02.pdf"
+    ],
+    "exceptions": []
+  },
+  {
+    "card_ref": "CARD-0012",
+    "layout": "b",
+    "scenario": "correct_same_period_refund",
+    "files": [
+      "b-CARD-0012-2026-01.pdf",
+      "b-CARD-0012-2026-02.pdf"
+    ],
+    "exceptions": []
+  },
+  {
+    "card_ref": "CARD-0013",
+    "layout": "b",
+    "scenario": "correct_later_refund",
+    "files": [
+      "b-CARD-0013-2026-01.pdf",
+      "b-CARD-0013-2026-02.pdf"
+    ],
+    "exceptions": []
+  },
+  {
+    "card_ref": "CARD-0014",
+    "layout": "b",
+    "scenario": "correct_capped_later_refund",
+    "files": [
+      "b-CARD-0014-2026-01.pdf",
+      "b-CARD-0014-2026-02.pdf"
+    ],
+    "exceptions": []
+  },
+  {
+    "card_ref": "CARD-0015",
+    "layout": "b",
+    "scenario": "unmatched_refund",
+    "files": [
+      "b-CARD-0015-2026-01.pdf",
+      "b-CARD-0015-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "unmatched_refund",
+        "period_start": "2026-02-01"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0016",
+    "layout": "b",
+    "scenario": "wrong_rate",
+    "files": [
+      "b-CARD-0016-2026-01.pdf",
+      "b-CARD-0016-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-01-01",
+        "expected": "376.05",
+        "paid": "218.28"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0017",
+    "layout": "b",
+    "scenario": "missed_cap",
+    "files": [
+      "b-CARD-0017-2026-01.pdf",
+      "b-CARD-0017-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-01-01",
+        "expected": "1000.00",
+        "paid": "1500.00"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0018",
+    "layout": "b",
+    "scenario": "missing_reversal",
+    "files": [
+      "b-CARD-0018-2026-01.pdf",
+      "b-CARD-0018-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-02-01",
+        "expected": "-69.42",
+        "paid": "165.95"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0019",
+    "layout": "b",
+    "scenario": "rewarded_fee",
+    "files": [
+      "b-CARD-0019-2026-01.pdf",
+      "b-CARD-0019-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-01-01",
+        "expected": "142.33",
+        "paid": "157.33"
+      }
+    ]
+  },
+  {
+    "card_ref": "CARD-0020",
+    "layout": "b",
+    "scenario": "duplicate_credit",
+    "files": [
+      "b-CARD-0020-2026-01.pdf",
+      "b-CARD-0020-2026-02.pdf"
+    ],
+    "exceptions": [
+      {
+        "type": "cashback_mismatch",
+        "period_start": "2026-01-01",
+        "expected": "166.82",
+        "paid": "333.64"
+      }
+    ]
+  }
+]
