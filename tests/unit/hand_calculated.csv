@@ -1,0 +1,16 @@
+case,period,category,reference,original_reference,amount
+mixed_month,1,Travel,MIX_T1,,10000.00
+mixed_month,1,Groceries,MIX_G1,,2350.00
+mixed_month,1,Shopping,MIX_S1,,150.50
+mixed_month,1,Fee,MIX_F1,,500.00
+mixed_month,1,expected,,,525.01
+monthly_cap,1,Travel,CAP_T1,,24000.00
+monthly_cap,1,Fee,CAP_F1,,500.00
+monthly_cap,1,expected,,,1000.00
+same_month_refund,1,Travel,SAME_T1,,10000.00
+same_month_refund,1,Refund,SAME_R1,SAME_T1,2000.00
+same_month_refund,1,expected,,,400.00
+later_refund,1,Travel,LATER_T1,,15000.00
+later_refund,1,expected,,,750.00
+later_refund,2,Refund,LATER_R1,LATER_T1,5000.00
+later_refund,2,expected,,,-250.00
