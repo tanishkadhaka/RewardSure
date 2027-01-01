@@ -33,9 +33,7 @@ def import_statement(engine: Engine, pdf: bytes, file_name: str, reviewer: str =
     return outcome
 
 
-def _store(
-    conn: Connection, statement: Statement, file_hash: str, file_name: str
-) -> tuple[Outcome, int]:
+def _store(conn: Connection, statement: Statement, file_hash: str, file_name: str) -> tuple[Outcome, int]:
     # One import per card at a time, so the checks below cannot race each other.
     conn.execute(select(func.pg_advisory_xact_lock(func.hashtext(statement.card_ref))))
 
@@ -51,7 +49,9 @@ def _store(
         )
     )
     if overlapping:
-        raise StatementRejected(f"{statement.card_ref} already has a statement for this period: {overlapping}")
+        raise StatementRejected(
+            f"{statement.card_ref} already has a statement for this period: {overlapping}"
+        )
 
     references = [line.reference for line in statement.lines if line.kind == "purchase"]
     reused = conn.scalars(
@@ -87,7 +87,12 @@ def _store(
 
 
 def _audit(
-    conn: Connection, reviewer: str, outcome: Outcome, file_hash: str, file_name: str, statement_id: int | None
+    conn: Connection,
+    reviewer: str,
+    outcome: Outcome,
+    file_hash: str,
+    file_name: str,
+    statement_id: int | None,
 ) -> None:
     conn.execute(
         insert(AuditRecord).values(

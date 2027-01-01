@@ -61,9 +61,7 @@ class StatementLine(Base):
         UniqueConstraint("statement_id", "line_no"),
         # card_ref is repeated here so a purchase reference can be unique per card;
         # this key stops it drifting from the statement's own card.
-        ForeignKeyConstraint(
-            ["statement_id", "card_ref"], ["statements.id", "statements.card_ref"]
-        ),
+        ForeignKeyConstraint(["statement_id", "card_ref"], ["statements.id", "statements.card_ref"]),
         Index(
             "one_purchase_per_reference",
             "card_ref",
@@ -73,8 +71,7 @@ class StatementLine(Base):
         ),
         CheckConstraint("amount > 0", name="amount_positive"),
         CheckConstraint(
-            "kind IN ('purchase', 'refund', 'fee', 'interest', 'payment',"
-            " 'cashback', 'cashback_reversal')",
+            "kind IN ('purchase', 'refund', 'fee', 'interest', 'payment', 'cashback', 'cashback_reversal')",
             name="kind_known",
         ),
         CheckConstraint(
@@ -100,9 +97,7 @@ class AuditRecord(Base):
     __tablename__ = "audit_log"
 
     id: Mapped[int] = mapped_column(primary_key=True)
-    at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default=func.clock_timestamp()
-    )
+    at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.clock_timestamp())
     reviewer: Mapped[str]
     action: Mapped[str]
     file_hash: Mapped[str]

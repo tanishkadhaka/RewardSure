@@ -5,7 +5,14 @@ from datetime import date
 from decimal import Decimal
 
 PURCHASE_CATEGORIES = {
-    "Travel", "Groceries", "Dining", "Fuel", "Shopping", "Utilities", "Health", "Entertainment",
+    "Travel",
+    "Groceries",
+    "Dining",
+    "Fuel",
+    "Shopping",
+    "Utilities",
+    "Health",
+    "Entertainment",
 }
 # Any other printed category must be one of these, so a new kind of charge is
 # rejected for a person to look at instead of quietly earning cashback.

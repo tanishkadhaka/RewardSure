@@ -204,7 +204,7 @@ def _build(card_ref: str, scenario: Callable, rng: random.Random) -> tuple[list[
                 card.add(month, "Cashback", amount, "Cashback credit", day=end.day)
             elif amount < 0:
                 card.add(month, "Cashback reversal", -amount, "Cashback reversed", day=end.day)
-        statement = _statement(card_ref, start, end, card.months[month], balance)
+        statement = make_statement(card_ref, start, end, card.months[month], balance)
         balance = statement.totals.closing_balance
         statements.append(statement)
     if scenario is unmatched_refund:
@@ -212,7 +212,7 @@ def _build(card_ref: str, scenario: Callable, rng: random.Random) -> tuple[list[
     return statements, seeded
 
 
-def _statement(card_ref: str, start: date, end: date, lines: list[Line], opening: Decimal) -> Statement:
+def make_statement(card_ref: str, start: date, end: date, lines: list[Line], opening: Decimal) -> Statement:
     sums = dict.fromkeys(
         ["travel", "purchase", "refund", "fee", "interest", "payment", "cashback", "cashback_reversal"],
         Decimal("0.00"),
